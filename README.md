@@ -8,7 +8,7 @@ Gerenciar um programa de mentoria dentro do ServiceNow: o mentorado pede uma ses
 
 ## Como funciona
 
-1. A mentorada abre o pedido pelo Employee Center.
+1. O mentorado abre o pedido pelo Employee Center.
 2. A sessão fica aguardando a aprovação do mentor.
 3. Se o mentor aprova, a sessão passa para aceita e o campo de feedback aparece.
 4. Com o feedback preenchido, a sessão é concluída e o contador de sessões do mentor sobe em um.
@@ -28,6 +28,3 @@ Gerenciar um programa de mentoria dentro do ServiceNow: o mentorado pede uma ses
 
 Apresentação de 5 minutos entregue à Aoop: [post no LinkedIn](https://lnkd.in/p/e-xZNz8w)
 
-## Sobre o update set
-
-O arquivo em `update-sets/` é o original, de 01/11/2026. Ele guardou só a camada de segurança da aplicação (papéis e ACLs). As tabelas, os formulários e a automação ficaram em outro update set, que se perdeu junto com o PDI. A aplicação completa aparece no vídeo. Hoje eu confiro o que o update set capturou antes de exportar.
