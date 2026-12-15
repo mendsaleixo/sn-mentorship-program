@@ -24,6 +24,10 @@ Gerenciar um programa de mentoria dentro do ServiceNow: o mentorado pede uma ses
 - **Estado inicial** definido por Dictionary Override, porque o campo vem da Task, e Process Flow Formatter mostrando a evolução da sessão.
 - **Segurança:** ACLs com "is (dynamic) Me" (a mentorada só altera o que abriu e o mentor só altera o próprio cadastro), UI Policies impedindo que a mentorada avance etapas e ACLs nos campos herdados da Task.
 
+## Versão entregue
+
+[`desafio_aoop_final.xml`](update-sets/desafio_aoop_final.xml): update set entregue à Aoop, com o nome original. Para importar num PDI, siga a [documentação oficial](https://www.servicenow.com/docs/r/application-development/system-update-sets/t_SaveAnUpdateSetAsAnXMLFile.html).
+
 ## Vídeo
 
 Apresentação de 5 minutos entregue à Aoop: [post no LinkedIn](https://lnkd.in/p/e-xZNz8w)
