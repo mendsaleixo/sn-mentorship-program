@@ -2,9 +2,9 @@
 
 Desafio final do 14º Bootcamp Shark in ServiceNow, da Aoop (grupo NTT DATA), entregue em 01/11/2026. Fui selecionado para o bootcamp e, depois da apresentação deste projeto, para o processo seletivo interno da Aoop.
 
-Em dezembro de 2026 refiz a aplicação do zero num PDI ligado a este repositório pelo Source Control, com um commit por exercício e o passo a passo de cada um.
+Fiquei na faixa mais alta da avaliação dos instrutores (acima de 8), com dois pontos de acabamento a melhorar: o formulário da sessão organizado numa única seção e um erro de digitação no nome do menu. Em dezembro de 2026 refiz a aplicação do zero com Source Control, já com esses ajustes, um commit por exercício e o passo a passo de cada um.
 
-![Record Producer da sessão de mentoria no Employee Center](docs/prints/record-producer.jpg)
+![Formulário da sessão de mentoria visto pelo mentor, com o Process Flow no topo](docs/prints/extras-sessao-vista-pelo-mentor.jpg)
 
 ## O desafio
 
