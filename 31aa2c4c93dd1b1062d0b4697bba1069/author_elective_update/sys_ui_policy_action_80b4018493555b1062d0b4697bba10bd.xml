@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>short_description</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:42:03</sys_created_on>
+        <sys_id>80b4018493555b1062d0b4697bba10bd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>short_description</sys_name>
+        <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
+        <sys_update_name>sys_ui_policy_action_80b4018493555b1062d0b4697bba10bd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 17:42:03</sys_updated_on>
+        <table>x_49127_mentorsh_0_mentorship_session</table>
+        <ui_policy/>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>ignore</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=80b4018493555b1062d0b4697bba10bd"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</application>
+        <file_path/>
+        <instance_id>72c7c76bfbd94398363cf633beefdc69</instance_id>
+        <instance_name>dev403536</instance_name>
+        <name>sys_ui_policy_action_80b4018493555b1062d0b4697bba10bd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>short_description</field><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 17:42:03</sys_created_on><sys_id>80b4018493555b1062d0b4697bba10bd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>short_description</sys_name><sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package><sys_policy/><sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope><sys_update_name>sys_ui_policy_action_80b4018493555b1062d0b4697bba10bd</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 17:42:03</sys_updated_on><table>x_49127_mentorsh_0_mentorship_session</table><ui_policy/><value/><value_action>ignore</value_action><visible>ignore</visible></sys_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=80b4018493555b1062d0b4697bba10bd"/></record_update>]]></payload>
+        <payload_hash>-660206472</payload_hash>
+        <record_name>short_description</record_name>
+        <reverted_from/>
+        <source>6c09b80c93915b1062d0b4697bba10b6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:42:03</sys_created_on>
+        <sys_id>84b4058493555b1062d0b4697bba109a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a27ff26a8b0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 17:42:03</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>04b40584ae555b1096d68bd496f47c99</update_guid>
+        <update_guid_history>04b40584ae555b1096d68bd496f47c99:-660206472</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:43:42</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>1a261c32aa22425c8f3f8cf87d6ad731</sys_id>
+        <sys_metadata>80b4018493555b1062d0b4697bba10bd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>short_description</sys_name>
+        <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
+        <sys_scope_delete display_value="">378f71d832634681808d8b8df2301f41</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_80b4018493555b1062d0b4697bba10bd</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_80b4018493555b1062d0b4697bba10bd">84b4058493555b1062d0b4697bba109a</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 17:43:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

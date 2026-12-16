@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_policy">
+    <sys_ui_policy action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conditions table="x_49127_mentorsh_0_mentorship_session">state=10^ORstate=3^EQ<item display_value="Accepted" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="10"/>
+            <item display_value="Done" endquery="false" field="state" goto="false" newquery="false" operator="=" or="true" value="3"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </conditions>
+        <description/>
+        <global>true</global>
+        <inherit>false</inherit>
+        <isolate_script>true</isolate_script>
+        <model_id/>
+        <model_table/>
+        <on_load>true</on_load>
+        <order>200</order>
+        <reverse_if_false>true</reverse_if_false>
+        <run_scripts>true</run_scripts>
+        <script_false><![CDATA[function onCondition() {
+}]]></script_false>
+        <script_true><![CDATA[function onCondition() {
+    // Mentees never see the feedback, even on an accepted or done session
+    if (!g_user.hasRole('x_49127_mentorsh_0.mentor'))
+        g_form.setDisplay('session_feedback', false);
+}]]></script_true>
+        <set_values/>
+        <short_description>Show the feedback only to mentors, after acceptance</short_description>
+        <sys_class_name>sys_ui_policy</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:42:03</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>50b4058493555b1062d0b4697bba10ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Show the feedback only to mentors, after acceptance</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
+        <sys_update_name>sys_ui_policy_50b4058493555b1062d0b4697bba10ca</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 17:42:03</sys_updated_on>
+        <table>x_49127_mentorsh_0_mentorship_session</table>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_ui_policy>
+</record_update>
