@@ -36,7 +36,7 @@ Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por gru
 | [Exercício 1](docs/EX01.md) | Tabelas Mentor e Mentorship Session, numeração automática, menus, related lists e filtros de referência |
 | [Exercício 2](docs/EX02.md) | Segurança: ACLs por papel e por campo e visibilidade de menus e módulos |
 | [Exercício 3](docs/EX03.md) | Automação: fluxo de aprovação, espera do feedback e contador do mentor no Flow Designer |
-| [Projeto final](docs/prints/employee-center-pedido.jpg) | Pedido pelo Employee Center com User Criteria, regras no formulário e apresentação em vídeo |
+| [Exercício 4](docs/EX04.md) | Pedido pelo Employee Center: Record Producer, User Criteria e item de menu |
 
 Clique no nome da etapa para ver o passo a passo com os prints. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg) · [pedido preenchido](docs/prints/employee-center-pedido.jpg)
 
