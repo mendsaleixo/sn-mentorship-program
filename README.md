@@ -2,6 +2,8 @@
 
 Desafio final do 14º Bootcamp Shark in ServiceNow, da Aoop (grupo NTT DATA), entregue em 01/11/2026. Fui selecionado para o bootcamp e, depois da apresentação deste projeto, para o processo seletivo interno da Aoop.
 
+Em dezembro de 2026 refiz a aplicação do zero num PDI ligado a este repositório pelo Source Control, com um commit por exercício e o passo a passo de cada um.
+
 ![Record Producer da sessão de mentoria no Employee Center](docs/prints/record-producer.jpg)
 
 ## O desafio
@@ -21,13 +23,14 @@ Gerenciar um programa de mentoria dentro do ServiceNow: o mentorado pede uma ses
 - Aplicação escopada com papéis de mentor e mentorado, herdados pelos grupos do programa
 - Tabela de mentores criada do zero, com numeração automática, disponibilidade e contador de sessões concluídas
 - Tabela de sessões de mentoria estendendo a Task, com Process Flow mostrando a evolução da sessão
-- Pedido no Employee Center: item visível só para os grupos do programa (User Criteria), Record Producer gravando direto na tabela de sessões, Reference Qualifier que mostra só mentores disponíveis e Client Script que impede datas passadas
+- Pedido no Employee Center: item visível só para os grupos do programa (User Criteria), Record Producer gravando direto na tabela de sessões e Reference Qualifier que mostra só mentores disponíveis
+- Datas passadas barradas na tela (Client Scripts no formulário e no pedido) e na gravação (Business Rule)
 - Fluxo no Flow Designer que pede a aprovação do mentor, espera o feedback, conclui a sessão e soma um no contador do mentor
-- ACLs com "is (dynamic) Me": a mentorada só altera o que abriu e o mentor só altera o próprio cadastro. UI Policies e ACLs de campo impedem que a mentorada avance etapas
+- ACLs com "is (dynamic) Me": a mentorada só altera o que abriu e o mentor só altera o próprio cadastro. Uma ACL de campo e uma UI Policy com script impedem que a mentorada veja ou escreva o feedback
 
 ## Habilidades
 
-Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por grupo · ACLs por papel e por campo · Employee Center e User Criteria · Record Producer · Reference Qualifier · Client Scripts · UI Policies · Dictionary Override · Process Flow · Flow Designer com aprovação
+Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por grupo · ACLs por papel e por campo · Employee Center e User Criteria · Record Producer · Reference Qualifier · Client Scripts e Catalog Client Scripts · Business Rules · UI Policies · Dictionary Override · Process Flow · Flow Designer com aprovação
 
 ## Etapas
 
@@ -39,17 +42,19 @@ Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por gru
 | [Exercício 4](docs/EX04.md) | Pedido pelo Employee Center: Record Producer, User Criteria e item de menu |
 | [Atividades extras](docs/EXTRAS.md) | Datas passadas bloqueadas, UI Policies, Process Flow e item de menu por papel |
 
-Clique no nome da etapa para ver o passo a passo com os prints. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg) · [pedido preenchido](docs/prints/employee-center-pedido.jpg)
+Clique no nome da etapa para ver o passo a passo com os prints.
 
-## Arquivo entregue
+## Versão para teste
 
-[`desafio_aoop_final.xml`](update-sets/desafio_aoop_final.xml): update set com os papéis, as ACLs e a numeração da aplicação, com o nome original. Não é a aplicação completa: o funcionamento de ponta a ponta está no vídeo.
+A aplicação completa está neste repositório e pode ser importada num PDI pelo Source Control (App Engine Studio › Import app), com a URL do repositório e a branch `main`. Usuários, grupos e sessões de exemplo são dados e não vêm junto: para testar os papéis, crie os grupos "Mentorship Program - Mentores" e "Mentorship Program - Mentorados", com os papéis `mentor` e `mentee`, e ligue-os ao User Criteria "Mentorship Program Users".
 
 ## Decisões
 
 - A sessão estende a Task para herdar número, estado, work notes e aprovações, sem recriar nada.
 - O fluxo roda como usuário de sistema, porque muda o estado e o contador do mentor, o que a mentorada não pode fazer.
 - O estado inicial vem de um Dictionary Override, porque o campo State é herdado da Task.
+- O pedido é um Record Producer, e não um item de catálogo: grava a sessão direto na tabela, sem REQ/RITM, e a criação já dispara o fluxo.
+- A data passada é barrada em dois níveis: o Client Script avisa na hora, e a Business Rule protege a gravação por qualquer outro caminho.
 
 ## Vídeo
 
