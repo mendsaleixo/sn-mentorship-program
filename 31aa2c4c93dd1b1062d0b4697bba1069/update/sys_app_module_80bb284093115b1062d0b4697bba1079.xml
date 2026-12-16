@@ -19,7 +19,7 @@
         <query/>
         <report/>
         <require_confirmation>true</require_confirmation>
-        <roles/>
+        <roles>x_49127_mentorsh_0.mentor</roles>
         <route/>
         <screen/>
         <sys_class_name>sys_app_module</sys_class_name>
@@ -28,7 +28,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>80bb284093115b1062d0b4697bba1079</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Create new</sys_name>
         <sys_overrides/>
         <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
@@ -36,7 +36,7 @@
         <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
         <sys_update_name>sys_app_module_80bb284093115b1062d0b4697bba1079</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-16 15:52:49</sys_updated_on>
+        <sys_updated_on>2026-12-16 16:54:06</sys_updated_on>
         <timeline_page/>
         <title>Create new</title>
         <uncancelable>false</uncancelable>

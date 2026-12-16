@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Mentor: conduz sessões e mantém o próprio cadastro.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>rxrVEcG1kpflo5AGXLvp8Xv7MtV5lPeI3B8lE8OgGr4=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_49127_mentorsh_0.mentor</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>mentor</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 16:52:54</sys_created_on>
+        <sys_id>5c79708c93915b1062d0b4697bba1058</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_49127_mentorsh_0.mentor</sys_name>
+        <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
+        <sys_update_name>sys_user_role_5c79708c93915b1062d0b4697bba1058</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 16:52:54</sys_updated_on>
+    </sys_user_role>
+</record_update>
