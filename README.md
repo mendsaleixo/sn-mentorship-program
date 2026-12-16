@@ -1,6 +1,8 @@
 # Mentorship Program
 
-Desafio final do 14º Bootcamp Shark in ServiceNow, da Aoop (grupo NTT DATA), entregue em 01/11/2026.
+Desafio final do 14º Bootcamp Shark in ServiceNow, da Aoop (grupo NTT DATA), entregue em 01/11/2026. Fui selecionado para o bootcamp e, depois da apresentação deste projeto, para o processo seletivo interno da Aoop.
+
+![Pedido de sessão no Employee Center](docs/prints/employee-center-pedido.jpg)
 
 ## O desafio
 
@@ -16,19 +18,38 @@ Gerenciar um programa de mentoria dentro do ServiceNow: o mentorado pede uma ses
 
 ## O que a aplicação tem
 
-- **Papéis por grupo:** mentor e mentorado são atribuídos aos grupos do programa, e os usuários herdam o papel pelo grupo.
-- **Tabela de mentores**, criada do zero: numeração automática, disponibilidade e contador de sessões concluídas.
-- **Tabela de sessões de mentoria**, estendendo a Task: herda número, estado, work notes e aprovações sem precisar recriar nada.
-- **Pedido no Employee Center:** item visível só para quem está nos grupos do programa (User Criteria), Record Producer gravando direto na tabela de sessões, Reference Qualifier que mostra só mentores disponíveis e Client Script que impede datas passadas.
-- **Fluxo no Flow Designer**, rodando como usuário de sistema: muda os estados, pede a aprovação e atualiza o contador do mentor, coisas que a mentorada não pode fazer.
-- **Estado inicial** definido por Dictionary Override, porque o campo vem da Task, e Process Flow Formatter mostrando a evolução da sessão.
-- **Segurança:** ACLs com "is (dynamic) Me" (a mentorada só altera o que abriu e o mentor só altera o próprio cadastro), UI Policies impedindo que a mentorada avance etapas e ACLs nos campos herdados da Task.
+- Aplicação escopada com papéis de mentor e mentorado, herdados pelos grupos do programa
+- Tabela de mentores criada do zero, com numeração automática, disponibilidade e contador de sessões concluídas
+- Tabela de sessões de mentoria estendendo a Task, com Process Flow mostrando a evolução da sessão
+- Pedido no Employee Center: item visível só para os grupos do programa (User Criteria), Record Producer gravando direto na tabela de sessões, Reference Qualifier que mostra só mentores disponíveis e Client Script que impede datas passadas
+- Fluxo no Flow Designer que pede a aprovação do mentor, espera o feedback, conclui a sessão e soma um no contador do mentor
+- ACLs com "is (dynamic) Me": a mentorada só altera o que abriu e o mentor só altera o próprio cadastro. UI Policies e ACLs de campo impedem que a mentorada avance etapas
 
-## Versão entregue
+## Habilidades
 
-[`desafio_aoop_final.xml`](update-sets/desafio_aoop_final.xml): update set entregue à Aoop, com o nome original. Para importar num PDI, siga a [documentação oficial](https://www.servicenow.com/docs/r/application-development/system-update-sets/t_SaveAnUpdateSetAsAnXMLFile.html).
+Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por grupo · ACLs por papel e por campo · Employee Center e User Criteria · Record Producer · Reference Qualifier · Client Scripts · UI Policies · Dictionary Override · Process Flow · Flow Designer com aprovação
+
+## Etapas
+
+| Etapa | O que foi feito |
+|---|---|
+| [Desafio 1](docs/prints/app-engine-studio.jpg) | Tabelas Mentor e Mentorship Session, numeração automática, menus, related lists e filtros de referência |
+| [Desafio 2](docs/prints/acls.jpg) | Segurança: ACLs por papel e por campo e visibilidade de menus e módulos |
+| [Desafio 3](docs/prints/fluxo-aprovacao.jpg) | Automação: fluxo de aprovação, espera do feedback e contador do mentor no Flow Designer |
+| [Projeto final](docs/prints/employee-center-pedido.jpg) | Pedido pelo Employee Center com User Criteria, regras no formulário e apresentação em vídeo |
+
+Clique no nome da etapa para ver o print. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg)
+
+## Arquivo entregue
+
+[`desafio_aoop_final.xml`](update-sets/desafio_aoop_final.xml): update set com os papéis, as ACLs e a numeração da aplicação, com o nome original. Não é a aplicação completa: o funcionamento de ponta a ponta está no vídeo.
+
+## Decisões
+
+- A sessão estende a Task para herdar número, estado, work notes e aprovações, sem recriar nada.
+- O fluxo roda como usuário de sistema, porque muda o estado e o contador do mentor, o que a mentorada não pode fazer.
+- O estado inicial vem de um Dictionary Override, porque o campo State é herdado da Task.
 
 ## Vídeo
 
 Apresentação de 5 minutos entregue à Aoop: [post no LinkedIn](https://lnkd.in/p/e-xZNz8w)
-
