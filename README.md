@@ -2,7 +2,7 @@
 
 Desafio final do 14º Bootcamp Shark in ServiceNow, da Aoop (grupo NTT DATA), entregue em 01/11/2026. Fui selecionado para o bootcamp e, depois da apresentação deste projeto, para o processo seletivo interno da Aoop.
 
-![Pedido de sessão no Employee Center](docs/prints/employee-center-pedido.jpg)
+![Record Producer da sessão de mentoria no Employee Center](docs/prints/record-producer.jpg)
 
 ## O desafio
 
@@ -38,7 +38,7 @@ Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por gru
 | [Desafio 3](docs/prints/fluxo-aprovacao.jpg) | Automação: fluxo de aprovação, espera do feedback e contador do mentor no Flow Designer |
 | [Projeto final](docs/prints/employee-center-pedido.jpg) | Pedido pelo Employee Center com User Criteria, regras no formulário e apresentação em vídeo |
 
-Clique no nome da etapa para ver o print. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg)
+Clique no nome da etapa para ver o print. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg) · [pedido preenchido](docs/prints/employee-center-pedido.jpg)
 
 ## Arquivo entregue
 
