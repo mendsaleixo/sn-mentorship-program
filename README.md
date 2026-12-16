@@ -33,12 +33,12 @@ Aplicação escopada (App Engine Studio) · Extensão da Task · Papéis por gru
 
 | Etapa | O que foi feito |
 |---|---|
-| [Desafio 1](docs/prints/app-engine-studio.jpg) | Tabelas Mentor e Mentorship Session, numeração automática, menus, related lists e filtros de referência |
-| [Desafio 2](docs/prints/acls.jpg) | Segurança: ACLs por papel e por campo e visibilidade de menus e módulos |
-| [Desafio 3](docs/prints/fluxo-aprovacao.jpg) | Automação: fluxo de aprovação, espera do feedback e contador do mentor no Flow Designer |
+| [Exercício 1](docs/EX01.md) | Tabelas Mentor e Mentorship Session, numeração automática, menus, related lists e filtros de referência |
+| [Exercício 2](docs/EX02.md) | Segurança: ACLs por papel e por campo e visibilidade de menus e módulos |
+| [Exercício 3](docs/EX03.md) | Automação: fluxo de aprovação, espera do feedback e contador do mentor no Flow Designer |
 | [Projeto final](docs/prints/employee-center-pedido.jpg) | Pedido pelo Employee Center com User Criteria, regras no formulário e apresentação em vídeo |
 
-Clique no nome da etapa para ver o print. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg) · [pedido preenchido](docs/prints/employee-center-pedido.jpg)
+Clique no nome da etapa para ver o passo a passo com os prints. Mais prints: [sessão aguardando aprovação](docs/prints/sessao-aprovacao.jpg) · [contador de sessões do mentor](docs/prints/mentores-contador.jpg) · [pedido preenchido](docs/prints/employee-center-pedido.jpg)
 
 ## Arquivo entregue
 
