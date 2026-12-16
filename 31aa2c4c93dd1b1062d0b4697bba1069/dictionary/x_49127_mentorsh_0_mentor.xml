@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6a2be4cc93dd1b1062d0b4697bba1016" label="Mentor" max_length="40" name="x_49127_mentorsh_0_mentor" type="collection">
+        <element display="true" label="Name" max_length="32" name="name" reference="sys_user" type="reference"/>
+        <element choice="1" label="Expertise area" max_length="40" name="expertise_area" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Financial" value="financial"/>
+                <element inactive_on_update="false" label="IT" value="it"/>
+                <element inactive_on_update="false" label="Health" value="health"/>
+                <element inactive_on_update="false" label="Other" value="other"/>
+                <element inactive_on_update="false" label="Marketing" value="marketing"/>
+            </choice>
+        </element>
+        <element default="true" label="Available" max_length="40" name="available" type="boolean"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Biography" max_length="1000" name="biography" type="string"/>
+        <element default="0" label="Concluded Sessions" max_length="40" name="concluded_sessions" type="integer"/>
+        <index name="index">
+            <element name="name"/>
+        </index>
+    </element>
+</database>

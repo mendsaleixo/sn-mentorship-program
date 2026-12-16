@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="biography" label="Biography" language="en" table="x_49127_mentorsh_0_mentor">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>biography</element>
+            <help/>
+            <hint/>
+            <label>Biography</label>
+            <language>en</language>
+            <name>x_49127_mentorsh_0_mentor</name>
+            <plural>Biographys</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-16 15:50:43</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Biography</sys_name>
+            <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
+            <sys_update_name>sys_documentation_x_49127_mentorsh_0_mentor_biography_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-16 15:50:43</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
