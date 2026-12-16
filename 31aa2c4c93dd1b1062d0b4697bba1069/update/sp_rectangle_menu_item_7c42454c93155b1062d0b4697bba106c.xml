@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_rectangle_menu_item">
+    <sp_rectangle_menu_item action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <color>default</color>
+        <condition/>
+        <display_1/>
+        <display_2/>
+        <display_date/>
+        <filter/>
+        <glyph/>
+        <hint/>
+        <kb_article/>
+        <kb_category/>
+        <kb_topic/>
+        <label>Request a mentoring session</label>
+        <order>500</order>
+        <record_script/>
+        <sc_cat_item display_value="Request a mentoring session">91328d0c93155b1062d0b4697bba10dd</sc_cat_item>
+        <sc_category/>
+        <short_description/>
+        <sp_page display_value="sc_cat_item">9f12251147132100ba13a5554ee490f4</sp_page>
+        <sp_rectangle_menu display_value="Employee Center Menu">493d01365368301056c1ddeeff7b1207</sp_rectangle_menu>
+        <sp_rectangle_menu_item display_value="More">01ef85b65368301056c1ddeeff7b12ce</sp_rectangle_menu_item>
+        <sys_class_name>sp_rectangle_menu_item</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-16 17:31:26</sys_created_on>
+        <sys_id>7c42454c93155b1062d0b4697bba106c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Request a mentoring session</sys_name>
+        <sys_package display_value="Mentorship Program" source="x_49127_mentorsh_0">31aa2c4c93dd1b1062d0b4697bba1069</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mentorship Program">31aa2c4c93dd1b1062d0b4697bba1069</sys_scope>
+        <sys_update_name>sp_rectangle_menu_item_7c42454c93155b1062d0b4697bba106c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-16 17:31:26</sys_updated_on>
+        <table/>
+        <type>sc_cat_item</type>
+        <url/>
+        <url_target/>
+    </sp_rectangle_menu_item>
+    <sys_translated_text action="delete_multiple" query="documentkey=7c42454c93155b1062d0b4697bba106c"/>
+</record_update>
